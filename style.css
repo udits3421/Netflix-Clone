@@ -1,0 +1,500 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.main {
+    background-image: url("Images/netflix-bg.jpg");
+    height: 100vh;
+    min-height: 550px;
+    width: 100%;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.main .box {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.45) 50%, rgba(0, 0, 0, 0.9) 100%);
+    position: absolute;
+    top: 0;
+}
+
+nav,
+.curve h2,
+.movies,
+.main > h3,
+section,
+.Que,
+.last,
+.info,
+.end {
+    width: 90%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 88px;
+    position: relative;
+    z-index: 20;
+}
+
+nav img {
+    width: 148px;
+}
+
+nav div {
+    display: flex;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: calc(100% - 88px);
+    position: relative;
+    z-index: 10;
+    gap: 16px;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.hero p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.hero p:first-of-type {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.hero div,
+.last {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.btn,
+.Eng {
+    padding: 6px 16px;
+    background-color: rgba(22, 22, 22, 0.7);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn option,
+.Eng option {
+    background-color: #141414;
+    color: white;
+}
+
+.btn-redsn,
+.btn-red {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-redsn:hover,
+.btn-red:hover {
+    background-color: #c11119;
+}
+
+.btn-red {
+    padding: 0 24px;
+    height: 56px;
+    font-size: 22px;
+}
+
+.hero input,
+.last input {
+    height: 56px;
+    padding: 0 16px;
+    font-size: 16px;
+    color: white;
+    background-color: rgba(22, 22, 22, 0.7);
+    border: 1px solid rgba(128, 128, 128, 0.7);
+    border-radius: 4px;
+    width: 360px;
+}
+
+.hero input::placeholder,
+.last input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.curve {
+    margin-top: -40px;
+    position: relative;
+    z-index: 15;
+}
+
+.curve svg {
+    width: 100%;
+    height: 45px;
+    display: block;
+}
+
+.curve h2 {
+    font-size: 24px;
+    font-weight: 600;
+    padding-top: 16px;
+}
+
+.movies {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    row-gap: 40px;
+    padding: 24px 0 24px 16px;
+}
+
+.images {
+    height: 277px;
+    width: 100%;
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.images:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 18px rgba(255, 255, 255, 0.8);
+}
+
+.one,
+.two,
+.three,
+.four,
+.five,
+.six,
+.seven,
+.eight,
+.nine,
+.ten {
+    color: #000000;
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.85);
+    font-size: 92px;
+    font-weight: 900;
+    text-shadow: 0 0 18px rgba(255, 255, 255, 0.9);
+    line-height: 0.9;
+    margin: 0 0 8px -16px;
+}
+
+.kapilshow { background-image: url("Images/kapil-show.webp"); }
+.dhindora { background-image: url("Images/Dhindora.webp"); }
+.drishyam { background-image: url("Images/Drishyam.webp"); }
+.raanbali { background-image: url("Images/Ranabaali.webp"); }
+.adarsha-kutumb { background-image: url("Images/Adarsha-Kutumbam.webp"); }
+.baththa { background-image: url("Images/baththa.webp"); }
+.brandnewday { background-image: url("Images/Brand-new-day.webp"); }
+.gharanamogudu { background-image: url("Images/gharana-mogudu.webp"); }
+.scene { background-image: url("Images/scene.webp"); }
+.vishwanath { background-image: url("Images/vishwanath.webp"); }
+
+.main > h3 {
+    padding: 36px 0 12px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.main > h3 a {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    width: 100%;
+    margin-left: 100px;
+    padding: 0 24px;
+}
+
+.reason1,
+.reason2,
+.reason3,
+.reason4 {
+    min-height: 260px;
+    width: 20vw;
+    padding: 24px;
+    padding-bottom: 20px;
+    border-radius: 16px;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.master-svg{
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+
+}
+
+@media (max-width: 600px) {
+    section{
+        grid-template-columns: 1fr;
+        padding: 0 16px;
+        margin-left: 0;
+    }
+
+    .reason1,
+    .reason2,
+    .reason3,
+    .reason4{
+        width: 100%;
+    }
+}
+
+section h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+section p {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: auto;
+}
+
+.Que {
+    padding: 48px 0 24px;
+}
+
+.Que h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.faqcol {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.question {
+    width: 100%;
+    background-color: #2d2d2d;
+}
+
+.question summary {
+    list-style: none;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.question summary:hover {
+    background-color: #414141;
+}
+
+.question span {
+    font-size: 20px;
+}
+
+.question p {
+    padding: 22px;
+    border-top: 2px solid black;
+    font-size: 18px;
+    line-height: 1.45;
+}
+
+footer > p {
+    text-align: center;
+    padding: 28px 20px 8px;
+}
+
+.last {
+    padding-bottom: 24px;
+}
+
+.last input {
+    width: 100%;
+    max-width: 520px;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 16px 0 36px;
+    gap: 20px;
+}
+
+.info div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info a {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.end {
+    padding-bottom: 60px;
+}
+
+.india {
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+.captcha {
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 16px;
+    font-size: 13px;
+}
+
+.captcha a {
+    color: #448ef4;
+}
+
+@media (max-width: 960px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .movies {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    section,
+    .info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    nav img {
+        width: 100px;
+    }
+
+    .btn,
+    .Eng {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p:first-of-type {
+        font-size: 17px;
+    }
+
+    .hero div,
+    .last {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero input,
+    .last input {
+        width: 100%;
+    }
+
+    .btn-red {
+        height: 48px;
+        font-size: 18px;
+    }
+
+    .movies {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        row-gap: 24px;
+        padding: 20px 0 20px 10px;
+    }
+
+    .images {
+        height: 220px;
+    }
+
+    .one,
+    .two,
+    .three,
+    .four,
+    .five,
+    .six,
+    .seven,
+    .eight,
+    .nine,
+    .ten {
+        font-size: 72px;
+        margin: 0 0 6px -10px;
+    }
+
+    section {
+        grid-template-columns: 1fr;
+    }
+
+    .reason1,
+    .reason2,
+    .reason3,
+    .reason4 {
+        min-height: 200px;
+    }
+
+    .question span {
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="box"></div>
+        <header>
+            <a href="index.html"><img src="logo.svg" alt="Netflix"></a>
+        </header>
+
+        <form class="login-box" id="signin-box">
+            <h1>Sign In</h1>
+            <input type="email" id="email" placeholder="Enter Email" required>
+            <input type="password" id="password" placeholder="Enter Password" required>
+            <button type="submit" class="btn-red" id="signin-btn">Sign In</button>
+            <div class="account">
+                Don't have an Account? <a href="#signup-box" id="show-signup">Create Account</a>
+            </div>
+            <p class="msg" id="signin-msg"></p>
+            <p class="captcha">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#">Learn more.</a></p>
+        </form>
+
+        <form class="login-box" id="signup-box" hidden>
+            <h1>Create Account</h1>
+            <input type="email" id="signup-email" placeholder="Enter Email" required>
+            <button type="submit" class="btn-red" id="signup-btn">Send OTP</button>
+            <div class="account">
+                Already have an Account? <a href="#signin-box" id="show-signin">Sign In</a>
+            </div>
+            <p class="msg" id="signup-msg"></p>
+            <p class="captcha">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#">Learn more.</a></p>
+        </form>
+
+        <form class="login-box" id="otp-box" hidden>
+            <h1>Enter OTP</h1>
+            <p class="otp-text">We sent a verification code to <span id="user-email"></span></p>
+            <input type="text" id="otp" placeholder="Enter 6-digit OTP" maxlength="6" required>
+            <button type="submit" class="btn-red">Verify &amp; Continue</button>
+            <button type="button" class="btn-back" id="back-btn">Back to Create Account</button>
+            <p class="msg" id="otp-msg"></p>
+        </form>
+
+        <form class="login-box" id="password-box" hidden>
+            <h1>Create Password</h1>
+            <p class="otp-text">Set a password for <span id="verified-email"></span></p>
+            <input type="password" id="new-password" placeholder="Create Password" minlength="6" required>
+            <input type="password" id="confirm-password" placeholder="Confirm Password" minlength="6" required>
+            <button type="submit" class="btn-red" id="proceed-btn">Proceed</button>
+            <p class="msg" id="password-msg"></p>
+        </form>
+
+        <footer>
+            <p>Questions? Call <a href="#">000-800-919-1743</a></p>
+            <div class="info">
+                <a href="#">FAQ</a>
+                <a href="#">Help Centre</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Corporate Information</a>
+            </div>
+            <select class="Eng" aria-label="Language">
+                <option value="en">English</option>
+                <option value="hi">हिन्दी</option>
+            </select>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="login.js"></script>
+</body>
+
+</html>
